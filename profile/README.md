@@ -4,7 +4,7 @@
 
 <p align="center">**Product videos recorded by Brazilian creators.**<br>**The brand picks the creator from test videos.**</p>
 
-<p align="center">**English** · [Português](profile-README.pt.md) · [Español](profile-README.es.md)</p>
+<p align="center"><strong>English</strong> · <a href="profile-README.pt.md">Português</a> · <a href="profile-README.es.md">Español</a></p>
 
 | Step | How it works |
 |---|---|
@@ -16,4 +16,4 @@ Influencefy is in pilot stage in Brazil. Usage rights carry prices on the site. 
 
 ## Use it now
 
-The pilot site is live at https://influencefy.com.br . A brand sends the brief there, creators record test videos, and the brand picks before production. Usage terms and prices sit on the site.
+The pilot site is live at https://influencefy.com.br . A brand sends the brief there, creators record test videos, and the brand picks from those tests.
