@@ -1,0 +1,19 @@
+<p align="center"><img src="assets/banner.svg" alt="Influencefy" width="100%"></p>
+
+<h1 align="center">Influencefy</h1>
+
+<p align="center">**Videos de producto grabados por creadores brasileños.**<br>**La marca elige al creador por los videos de prueba.**</p>
+
+<p align="center">[English](profile-README.md) · [Português](profile-README.pt.md) · **Español**</p>
+
+| Etapa | Cómo funciona |
+|---|---|
+| Briefing | La marca describe el producto |
+| Videos de prueba | Los creadores graban una prueba corta |
+| Elección | La marca elige antes de la producción |
+
+Influencefy está en fase piloto en Brasil. El derecho de uso tiene precio en el sitio. Un período de 90 días está incluido.
+
+## Úsalo ahora
+
+El sitio piloto está en línea en https://influencefy.com.br . La marca envía el brief allí, los creadores graban videos de prueba y la marca elige antes de la producción. Plazos de uso y precios están en el sitio.
