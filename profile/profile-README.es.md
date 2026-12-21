@@ -4,7 +4,7 @@
 
 <p align="center">**Videos de producto grabados por creadores brasileños.**<br>**La marca elige al creador por los videos de prueba.**</p>
 
-<p align="center">[English](profile-README.md) · [Português](profile-README.pt.md) · **Español**</p>
+<p align="center"><a href="README.md">English</a> · <a href="profile-README.pt.md">Português</a> · <strong>Español</strong></p>
 
 | Etapa | Cómo funciona |
 |---|---|

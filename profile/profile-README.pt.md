@@ -4,7 +4,7 @@
 
 <p align="center">**Vídeos de produto gravados por criadores brasileiros.**<br>**A marca escolhe o criador pelos vídeos-teste.**</p>
 
-<p align="center">[English](profile-README.md) · **Português** · [Español](profile-README.es.md)</p>
+<p align="center"><a href="README.md">English</a> · <strong>Português</strong> · <a href="profile-README.es.md">Español</a></p>
 
 | Etapa | Como funciona |
 |---|---|
