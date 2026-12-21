@@ -2,7 +2,7 @@
 
 <h1 align="center">Influencefy</h1>
 
-<p align="center">**Vídeos de produto gravados por criadores brasileiros.**<br>**A marca escolhe o criador pelos vídeos-teste.**</p>
+<p align="center"><strong>Vídeos de produto gravados por criadores brasileiros.</strong><br><strong>A marca escolhe o criador pelos vídeos-teste.</strong></p>
 
 <p align="center"><a href="README.md">English</a> · <strong>Português</strong> · <a href="profile-README.es.md">Español</a></p>
 
