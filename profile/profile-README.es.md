@@ -17,3 +17,7 @@ Influencefy está en fase piloto en Brasil. El derecho de uso tiene precio en el
 ## Úsalo ahora
 
 El sitio piloto está en línea en https://influencefy.com.br . La marca envía el brief allí, los creadores graban videos de prueba y la marca elige antes de la producción. Plazos de uso y precios están en el sitio.
+
+---
+
+Creado por [Camillo Dantas](https://github.com/camillodantas), especialista en SEO para IA y CEO de Success Makers. [camillodantas.com](https://camillodantas.com)
