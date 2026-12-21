@@ -2,7 +2,7 @@
 
 <h1 align="center">Influencefy</h1>
 
-<p align="center">**Product videos recorded by Brazilian creators.**<br>**The brand picks the creator from test videos.**</p>
+<p align="center"><strong>Product videos recorded by Brazilian creators.</strong><br><strong>The brand picks the creator from test videos.</strong></p>
 
 <p align="center"><strong>English</strong> · <a href="profile-README.pt.md">Português</a> · <a href="profile-README.es.md">Español</a></p>
 
